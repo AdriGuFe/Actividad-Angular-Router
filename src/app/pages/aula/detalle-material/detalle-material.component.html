@@ -1,0 +1,10 @@
+<h3>Detalle del material</h3>
+<p>Identificador: {{ id$ | async }}</p>
+<p>Origen: {{ origen$ | async }}</p>
+
+<nav>
+  <a [routerLink]="['/aula/materiales', 1]">Material 1</a>
+  <a [routerLink]="['/aula/materiales', 7]">Material 7</a>
+  <a [routerLink]="['/aula/materiales', 12]">Material 12</a>
+</nav>
+<a routerLink="../">Volver a la lista</a>
