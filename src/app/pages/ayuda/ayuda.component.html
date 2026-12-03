@@ -1,1 +1,23 @@
+<p class="eyebrow">Cargada con loadComponent</p>
 <h2>Ayuda</h2>
+<p class="muted">Tabla de comprobación de la actividad. Cada URL se abre como entrada directa en el navegador.</p>
+
+<div class="card table-wrap">
+  <table class="url-table">
+    <thead>
+      <tr><th>URL</th><th>Comportamiento esperado</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><a href="/">/</a></td><td>Redirección a /inicio</td></tr>
+      <tr><td><a href="/inicio">/inicio</a></td><td>Muestra Inicio</td></tr>
+      <tr><td><a href="/portal">/portal</a></td><td>Redirige a /aula y después a Materiales</td></tr>
+      <tr><td><a href="/aula">/aula</a></td><td>Redirige a /aula/materiales</td></tr>
+      <tr><td><a href="/aula/materiales/7">/aula/materiales/7</a></td><td>Muestra el identificador 7</td></tr>
+      <tr><td><a href="/aula/materiales?orden=desc">/aula/materiales?orden=desc</a></td><td>Muestra el orden descendente</td></tr>
+      <tr><td><a href="/aula/materiales?orden=asc&amp;tipo=pdf">/aula/materiales?orden=asc&amp;tipo=pdf</a></td><td>Muestra ambos parámetros</td></tr>
+      <tr><td><a href="/aula/materiales/12?origen=destacados">/aula/materiales/12?origen=destacados</a></td><td>Muestra identificador y origen</td></tr>
+      <tr><td><a href="/antiguo-material/7">/antiguo-material/7</a></td><td>Redirige a /aula/materiales/7</td></tr>
+      <tr><td><a href="/no-existe">/no-existe</a></td><td>Muestra la página no encontrada</td></tr>
+    </tbody>
+  </table>
+</div>

@@ -1,8 +1,19 @@
-<h1>Portal educativo</h1>
-<nav>
-  <a routerLink="/inicio" routerLinkActive="activo">Inicio</a>
-  <a routerLink="/aula" routerLinkActive="activo">Aula</a>
-  <a routerLink="/ayuda" routerLinkActive="activo">Ayuda</a>
-</nav>
-<hr>
-<router-outlet />
+<header class="topbar">
+  <div class="topbar__inner">
+    <a routerLink="/inicio" class="brand">
+      <span class="brand__logo">P</span>
+      <h1>Portal educativo</h1>
+    </a>
+    <nav class="mainnav">
+      <a routerLink="/inicio" routerLinkActive="activo">Inicio</a>
+      <a routerLink="/aula" routerLinkActive="activo">Aula</a>
+      <a routerLink="/ayuda" routerLinkActive="activo">Ayuda</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page">
+  <router-outlet />
+</main>
+
+<footer class="footer">Actividad · Navegación por rutas con Angular Router</footer>

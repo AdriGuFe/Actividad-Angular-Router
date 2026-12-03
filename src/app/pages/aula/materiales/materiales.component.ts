@@ -1,11 +1,11 @@
 import { AsyncPipe } from '@angular/common';
 import { Component, inject } from '@angular/core';
-import { ActivatedRoute, RouterLink } from '@angular/router';
+import { ActivatedRoute, RouterLink, RouterLinkActive } from '@angular/router';
 import { map } from 'rxjs';
 
 @Component({
   selector: 'app-materiales',
-  imports: [RouterLink, AsyncPipe],
+  imports: [RouterLink, RouterLinkActive, AsyncPipe],
   templateUrl: './materiales.component.html',
   styleUrl: './materiales.component.css'
 })

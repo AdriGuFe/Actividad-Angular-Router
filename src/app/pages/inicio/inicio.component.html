@@ -1,1 +1,27 @@
-<h2>Inicio</h2>
+<section class="hero">
+  <p class="eyebrow">Bienvenida</p>
+  <h2>Inicio</h2>
+  <p>Portal educativo para practicar Angular Router: rutas hijas, parámetros, redirecciones y carga diferida.</p>
+  <div class="actions">
+    <a class="btn" routerLink="/aula">Entrar al aula →</a>
+    <a class="btn btn--ghost" routerLink="/ayuda">Ver ayuda</a>
+  </div>
+</section>
+
+<nav class="grid">
+  <a class="material-card" routerLink="/aula/materiales">
+    <span class="material-card__num">Aula</span>
+    <span class="material-card__title">Materiales</span>
+    <span class="muted">Parámetros de ruta y de consulta</span>
+  </a>
+  <a class="material-card" routerLink="/aula/avisos">
+    <span class="material-card__num">Aula</span>
+    <span class="material-card__title">Avisos</span>
+    <span class="muted">Ruta hija con loadComponent</span>
+  </a>
+  <a class="material-card material-card--featured" [routerLink]="['/aula/materiales', 12]" [queryParams]="{ origen: 'destacados' }">
+    <span class="material-card__num">★ Destacado</span>
+    <span class="material-card__title">Material 12</span>
+    <span class="muted">Identificador + origen</span>
+  </a>
+</nav>

@@ -1,24 +1,42 @@
 <h3>Materiales disponibles</h3>
-<nav>
-  <a [routerLink]="['/aula/materiales', 1]">Material 1</a>
-  <a [routerLink]="['/aula/materiales', 7]">Material 7</a>
-  <a [routerLink]="['/aula/materiales', 12]">Material 12</a>
-  <a [routerLink]="['/aula/materiales', 12]" [queryParams]="{ origen: 'destacados' }">Material destacado</a>
+<nav class="grid">
+  <a class="material-card" [routerLink]="['/aula/materiales', 1]">
+    <span class="material-card__num">#01</span>
+    <span class="material-card__title">Material 1</span>
+    <span class="muted">Introducción a Angular</span>
+  </a>
+  <a class="material-card" [routerLink]="['/aula/materiales', 7]">
+    <span class="material-card__num">#07</span>
+    <span class="material-card__title">Material 7</span>
+    <span class="muted">Rutas y navegación</span>
+  </a>
+  <a class="material-card" [routerLink]="['/aula/materiales', 12]">
+    <span class="material-card__num">#12</span>
+    <span class="material-card__title">Material 12</span>
+    <span class="muted">Lazy loading</span>
+  </a>
+  <a class="material-card material-card--featured" [routerLink]="['/aula/materiales', 12]" [queryParams]="{ origen: 'destacados' }">
+    <span class="material-card__num">★ Destacado</span>
+    <span class="material-card__title">Material destacado</span>
+    <span class="muted">#12 · origen=destacados</span>
+  </a>
 </nav>
 
 <h4>Orden</h4>
-<nav>
-  <a routerLink="/aula/materiales" [queryParams]="{ orden: 'asc' }">Orden ascendente</a>
-  <a routerLink="/aula/materiales" [queryParams]="{ orden: 'desc' }">Orden descendente</a>
+<nav class="chips">
+  <a routerLink="/aula/materiales" [queryParams]="{ orden: 'asc' }" routerLinkActive="activo">Orden ascendente</a>
+  <a routerLink="/aula/materiales" [queryParams]="{ orden: 'desc' }" routerLinkActive="activo">Orden descendente</a>
 </nav>
 
 <h4>Tipo</h4>
-<nav>
-  <a [routerLink]="[]" [queryParams]="{ tipo: 'pdf' }" queryParamsHandling="merge">Solo PDF</a>
-  <a [routerLink]="[]" [queryParams]="{ tipo: 'video' }" queryParamsHandling="merge">Solo vídeo</a>
-  <a [routerLink]="[]" queryParamsHandling="preserve">Recargar conservando filtros</a>
-  <a routerLink="/aula/materiales">Quitar filtros</a>
+<nav class="chips">
+  <a [routerLink]="[]" [queryParams]="{ tipo: 'pdf' }" queryParamsHandling="merge" routerLinkActive="activo">Solo PDF</a>
+  <a [routerLink]="[]" [queryParams]="{ tipo: 'video' }" queryParamsHandling="merge" routerLinkActive="activo">Solo vídeo</a>
+  <a class="chip--quiet" [routerLink]="[]" queryParamsHandling="preserve">Recargar conservando filtros</a>
+  <a class="chip--quiet" routerLink="/aula/materiales">Quitar filtros</a>
 </nav>
 
-<p>Orden seleccionado: {{ orden$ | async }}</p>
-<p>Tipo seleccionado: {{ tipo$ | async }}</p>
+<div class="params">
+  <p>Orden seleccionado: <strong>{{ orden$ | async }}</strong></p>
+  <p>Tipo seleccionado: <strong>{{ tipo$ | async }}</strong></p>
+</div>

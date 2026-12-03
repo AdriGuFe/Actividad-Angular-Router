@@ -1,10 +1,17 @@
-<h3>Detalle del material</h3>
-<p>Identificador: {{ id$ | async }}</p>
-<p>Origen: {{ origen$ | async }}</p>
+<article class="card detalle">
+  <div class="detalle__badge">{{ id$ | async }}</div>
+  <div>
+    <h3>Detalle del material</h3>
+    <p>Identificador: <strong>{{ id$ | async }}</strong></p>
+    <p>Origen: <span class="tag">{{ origen$ | async }}</span></p>
+  </div>
+</article>
 
-<nav>
-  <a [routerLink]="['/aula/materiales', 1]">Material 1</a>
-  <a [routerLink]="['/aula/materiales', 7]">Material 7</a>
-  <a [routerLink]="['/aula/materiales', 12]">Material 12</a>
-</nav>
-<a routerLink="../">Volver a la lista</a>
+<div class="pager">
+  <a class="back-link" routerLink="../">← Volver a la lista</a>
+  <nav class="chips">
+    <a [routerLink]="['/aula/materiales', 1]" routerLinkActive="activo">Material 1</a>
+    <a [routerLink]="['/aula/materiales', 7]" routerLinkActive="activo">Material 7</a>
+    <a [routerLink]="['/aula/materiales', 12]" routerLinkActive="activo">Material 12</a>
+  </nav>
+</div>
